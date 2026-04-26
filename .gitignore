@@ -1,6 +1,4 @@
-# ========================
-# 1. Binaries / Hasil Build
-# ========================
+# Binaries
 *.exe
 *.exe~
 *.dll
@@ -10,30 +8,23 @@
 *.out
 /shipping-service
 
-# ========================
-# 2. Test Output & Coverage
-# ========================
+
+# Test Output & Coverage
 *.coverprofile
 coverage.out
 c.out
 
-# ========================
-# 3. Environment & Secrets (KRITIKAL)
-# ========================
+# Environment
 .env
 .env.*
 !.env.example
 
-# ========================
-# 4. Editor / IDE
-# ========================
+# IDE
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# ========================
-# 5. OS Specific
-# ========================
+# OS Specific
 .DS_Store
 Thumbs.db
